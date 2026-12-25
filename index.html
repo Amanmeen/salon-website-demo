@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salon Website Demo Jaipur | Premium Shop Website Design ₹1,999 Se — Aman Meena</title>
+<meta name="description" content="Salon aur beauty parlour ke liye premium demo website — haircut, facial, bridal makeup, price list, offers, reviews aur booking section. Aisi professional salon website ₹1,999 se, demo pehle paisa baad mein.">
+<meta name="keywords" content="salon website demo, beauty parlour website jaipur, salon website design india, small shop website, premium website design, aman meena">
+<meta name="author" content="Aman Meena">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://amanmeen.github.io/salon-website-demo/">
+<meta property="og:title" content="Salon Website Demo Jaipur | Premium Shop Website Design ₹1,999 Se — Aman Meena">
+<meta property="og:description" content="Salon aur beauty parlour ke liye premium demo website — services, price list, offers, reviews aur booking. Aisi website ₹1,999 se.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://amanmeen.github.io/salon-website-demo/">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#160b12;--card:#241019;--gold:#e8a84b;--pink:#f2a7c3;--cream:#fdf0f4;--muted:#d8b7c4;--line:#402030}
+body{font-family:Georgia,serif;background:var(--bg);color:var(--cream);line-height:1.6;overflow-x:hidden}
+a{color:var(--gold);text-decoration:none}
+.banner{background:linear-gradient(90deg,#e8a84b,#f2a7c3);color:#1a1002;text-align:center;padding:10px 16px;font-weight:bold;font-size:15px}
+.banner a{color:#1a1002;text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0;flex-wrap:wrap;gap:10px}
+.logo{font-size:24px;letter-spacing:2px}.logo b{color:var(--pink)}
+nav .links a{margin-left:18px;color:var(--muted)}
+.hero{text-align:center;padding:76px 20px 60px;background:radial-gradient(720px 360px at 50% 0%,rgba(242,167,195,.22),transparent);border:1px solid var(--line);border-radius:26px;margin:10px 0 8px;position:relative;perspective:1000px}
+.hero .tag{letter-spacing:4px;text-transform:uppercase;color:var(--pink);font-size:13px}
+.hero h1{font-size:clamp(38px,8vw,68px);line-height:1.1;margin:14px 0;animation:floatIn 1.1s ease both}
+.hero h1 em{color:var(--pink)}
+.hero p{color:var(--muted);max-width:620px;margin:0 auto 28px;font-size:18px;animation:floatIn 1.1s .15s ease both}
+.btn{display:inline-block;padding:14px 30px;border-radius:999px;background:linear-gradient(135deg,var(--gold),#c97f2b);color:#1a1002;font-weight:bold;margin:4px;background-size:200% auto;transition:.3s}
+.btn:hover{background-position:right center;transform:translateY(-3px) scale(1.03);box-shadow:0 14px 34px rgba(232,179,75,.35)}
+.btn.ghost{background:transparent;color:var(--pink);border:1px solid var(--pink)}
+section{padding:52px 0}
+h2{font-size:33px;text-align:center;margin-bottom:6px}h2 em{color:var(--pink)}
+.sub{text-align:center;color:var(--muted);margin-bottom:34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;transform-style:preserve-3d;transition:transform .35s ease,box-shadow .35s ease;will-change:transform}
+.card:hover{box-shadow:0 24px 60px rgba(242,167,195,.18)}
+.card .icon{font-size:36px;animation:floaty 3.4s ease-in-out infinite}
+.card h3{margin:10px 0 6px}.card p{color:var(--muted);font-size:15px}
+.menu-item{display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px dashed var(--line)}
+.menu-item b{color:var(--gold);white-space:nowrap}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;text-align:center}
+.info .big{font-size:22px;color:var(--pink)}
+.cta{text-align:center;background:linear-gradient(135deg,#2b1020,#241019);border:1px solid var(--gold);border-radius:22px;padding:46px 24px}
+footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:var(--muted);font-size:14px}
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .8s ease,transform .8s ease}
+.reveal.show{opacity:1;transform:none}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;text-align:center}
+.stat{background:linear-gradient(160deg,rgba(242,167,195,.14),rgba(255,255,255,.02));border:1px solid rgba(242,167,195,.45);border-radius:18px;padding:24px 12px;transition:transform .35s ease}
+.stat .num{font-size:38px;color:var(--pink);font-weight:bold}
+.stat p{color:var(--muted);font-size:14px}
+.faq details{background:rgba(255,255,255,.03);border:1px solid rgba(242,167,195,.3);border-radius:14px;padding:16px 20px;margin:10px 0}
+.faq summary{cursor:pointer;font-size:17px;color:#f6c9d9}
+.faq p{color:var(--muted);margin-top:8px;font-size:15px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.step{border-radius:18px;padding:24px;background:linear-gradient(160deg,rgba(242,167,195,.12),transparent);border:1px solid rgba(242,167,195,.35);transition:transform .35s ease}
+.step .n{font-size:34px;color:var(--pink);font-weight:bold}
+.step p{color:var(--muted);font-size:15px}
+.review{font-style:italic}.review b{color:var(--gold);font-style:normal}
+@keyframes floatIn{from{opacity:0;transform:translateY(34px) rotateX(14deg)}to{opacity:1;transform:none}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@media(max-width:640px){nav .links{display:none}}
+</style>
+</head>
+<body>
+<div class="banner">⭐ Ye ek DEMO website hai — aisi premium website aapke salon / dukaan ke liye bhi ban sakti hai, ₹1,999 se. <a href="mailto:amitda@proton.me">Email karo: amitda@proton.me</a></div>
+<div class="wrap">
+<nav><div class="logo">GLOW <b>STUDIO</b></div><div class="links"><a href="#services">Services</a><a href="#prices">Price List</a><a href="#offers">Offers</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a></div></nav>
+<header class="hero">
+<div class="tag">Jaipur · Salon &amp; Beauty Parlour</div>
+<h1>Khubsoorat look,<br><em>premium andaaz</em> mein.</h1>
+<p>Haircut, facial, bridal makeup aur complete beauty care — Glow Studio mein har customer khaas hai. Online price dekho, slot book karo, bina intezaar ke aao.</p>
+<a class="btn" href="#prices">Price List Dekho</a><a class="btn ghost" href="#visit">Slot Book Karo</a>
+</header>
+
+<section id="services"><h2>Hamari <em>Services</em></h2><p class="sub">Jo customer ko baar-baar wapas laati hain.</p>
+<div class="grid">
+<div class="card"><div class="icon">✂️</div><h3>Haircut &amp; Styling</h3><p>Latest trend ke haircut, hair spa, colour aur smoothening — expert haathon mein.</p></div>
+<div class="card"><div class="icon">✨</div><h3>Facial &amp; Clean-up</h3><p>Glow facial, de-tan, clean-up aur skin care — har skin type ke liye sahi treatment.</p></div>
+<div class="card"><div class="icon">👰</div><h3>Bridal Makeup</h3><p>Shaadi aur function ke liye premium bridal package, trial ke saath.</p></div>
+<div class="card"><div class="icon">💅</div><h3>Manicure &amp; Pedicure</h3><p>Nail art, manicure, pedicure aur waxing — saaf-suthra, hygienic mahaul.</p></div>
+<div class="card"><div class="icon">🎨</div><h3>Mehndi &amp; Party Look</h3><p>Mehndi design aur party makeup, har mauke ke liye ready look.</p></div>
+<div class="card"><div class="icon">🧴</div><h3>Premium Products</h3><p>Sirf branded aur skin-friendly products, koi sasta chemical nahi.</p></div>
+</div></section>
+
+<section id="prices"><h2>Price <em>List</em></h2><p class="sub">Daam saaf, koi chhupa charge nahi.</p>
+<div class="card">
+<div class="menu-item"><span>✂️ Haircut (Ladies / Gents)</span><b>₹199 se</b></div>
+<div class="menu-item"><span>✨ Glow Facial</span><b>₹799</b></div>
+<div class="menu-item"><span>🧖 Hair Spa</span><b>₹599</b></div>
+<div class="menu-item"><span>🎨 Hair Colour</span><b>₹999 se</b></div>
+<div class="menu-item"><span>💅 Manicure + Pedicure</span><b>₹699</b></div>
+<div class="menu-item"><span>👰 Bridal Makeup Package</span><b>₹4,999 se</b></div>
+<div class="menu-item"><span>🌿 Full Waxing</span><b>₹899</b></div>
+<div class="menu-item"><span>💄 Party Makeup</span><b>₹1,499</b></div>
+</div></section>
+
+<section id="offers"><h2>Aaj ke <em>Offers</em></h2><p class="sub">Har din kuch khaas, pehli visit par khaas chhoot.</p>
+<div class="stats">
+<div class="stat"><div class="num" data-count="30">0</div><p>% OFF pehli visit par</p></div>
+<div class="stat"><div class="num" data-count="199">0</div><p>₹ se haircut shuru</p></div>
+<div class="stat"><div class="num" data-count="7">0</div><p>Din khula, roz</p></div>
+<div class="stat"><div class="num" data-count="2000">0</div><p>Khush customer</p></div>
+</div></section>
+
+<section><h2>Booking <em>kaise hoti hai</em></h2><p class="sub">Sirf teen aasan step.</p>
+<div class="steps">
+<div class="step"><div class="n">1</div><h3>Service chuno</h3><p>Price list se apni service aur package chuno.</p></div>
+<div class="step"><div class="n">2</div><h3>Slot book karo</h3><p>Apna time fix karo, intezaar khatm.</p></div>
+<div class="step"><div class="n">3</div><h3>Glow ke saath jao</h3><p>Premium service ke baad fresh look ke saath ghar jao.</p></div>
+</div></section>
+
+<section id="reviews"><h2>Customer kya <em>kehte hain</em></h2><p class="sub">Demo reviews — aapke salon par asli reviews aayenge.</p>
+<div class="grid">
+<div class="card review"><p>“Haircut ekdum trend ke hisaab se, staff bahut achha aur jagah saaf.”</p><p><b>⭐⭐⭐⭐⭐ Priya, Jaipur</b></p></div>
+<div class="card review"><p>“Bridal makeup yahin se karwaya tha, look aur service dono premium.”</p><p><b>⭐⭐⭐⭐⭐ Sneha, Jaipur</b></p></div>
+<div class="card review"><p>“Facial ke baad glow saaf dikha, daam bhi sahi. Ab yahin aati hu.”</p><p><b>⭐⭐⭐⭐⭐ Kavita, Jaipur</b></p></div>
+</div></section>
+
+<section id="visit"><h2>Salon par <em>aao</em></h2><p class="sub">Hum aapka intezaar karenge.</p>
+<div class="info">
+<div class="card"><div class="big">🕘 10 AM – 9 PM</div><p>Roz khula, saaton din</p></div>
+<div class="card"><div class="big">📍 Jaipur, Rajasthan</div><p>Main market ke paas, aasan parking</p></div>
+<div class="card"><div class="big">📞 Booking</div><p>Slot booking ke liye salon par sampark karo</p></div>
+</div></section>
+
+<section class="faq"><h2>Aksar poochhe <em>sawaal</em></h2><p class="sub">Booking se pehle sab saaf.</p>
+<details><summary>Bridal package kitne pehle book karna hai?</summary><p>Shaadi ki date se 2–4 hafte pehle booking karna best rehta hai, trial bhi milta hai.</p></details>
+<details><summary>Walk-in customer aa sakta hai?</summary><p>Ha, lekin slot book karne se intezaar nahi karna padta.</p></details>
+<details><summary>Products kaun se use hote hain?</summary><p>Sirf branded, skin-friendly products use hote hain.</p></details>
+<details><summary>Aisi website mere salon ke liye kitne mein banegi?</summary><p>Starter ₹1,999, Standard ₹3,499, Logo ₹499 extra, Website + Android App ₹4,999. Hosted ready link included, domain included nahi, Play Store publishing extra.</p></details>
+</section>
+
+<section><div class="cta">
+<h2>Aisi website aapke salon ke liye?</h2>
+<p class="sub">Starter ₹1,999 · Standard ₹3,499 · Logo ₹499 extra · Website + Android App ₹4,999<br>Hosted ready link included · Domain included nahi · Play Store publishing extra<br>Demo pehle, paisa baad mein.</p>
+<a class="btn" href="mailto:amitda@proton.me">amitda@proton.me par email karo</a>
+<a class="btn ghost" href="https://amanmeen.github.io/">Aman Meena Portfolio</a>
+</div></section>
+
+<footer>Demo website by Aman Meena · Designer: Amit Meena · Glow Studio ek demo naam hai · <a href="https://discord.gg/S8zpk4GJ">Discord par judiye — Amit Meena Books aur Business</a></footer>
+</div>
+<script>
+document.querySelectorAll('.card,.step,.stat').forEach(function(el){
+  el.classList.add('reveal');
+  el.addEventListener('mousemove',function(e){
+    var r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+    el.style.transform='perspective(800px) rotateY('+(x*14)+'deg) rotateX('+(-y*14)+'deg) translateY(-6px)';
+  });
+  el.addEventListener('mouseleave',function(){el.style.transform='';});
+});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('show');
+  e.target.querySelectorAll('.num[data-count]').forEach(function(n){
+    if(n.done)return;n.done=1;var end=+n.dataset.count,t=0;
+    var iv=setInterval(function(){t+=Math.ceil(end/40);if(t>=end){t=end;clearInterval(iv);}n.textContent=t+'+';},35);
+  });}});},{threshold:.15});
+document.querySelectorAll('.reveal,section').forEach(function(el){io.observe(el);});
+</script>
+</body>
+</html>
